@@ -1,1 +1,0 @@
-var e={web:[`Web`,`Web`],"3d":[`3D`,`3D`],games:[`Videojuegos`,`Games`],pixel:[`Pixel art`,`Pixel art`],illustration:[`Ilustración`,`Illustration`],motion:[`Animación`,`Animation`]};function t(e,t){return e[t]||e.es||e.en}function n(e){return/\.(mp4|webm)(?:[?#]|$)/i.test(e)}export{t as n,n as r,e as t};
